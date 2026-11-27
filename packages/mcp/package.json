@@ -1,0 +1,55 @@
+{
+  "name": "@xtikapi/mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.xtikapi/mcp",
+  "description": "Official stdio MCP server for XTikAPI — query 19 social media platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, Instagram, X, Reddit) with 94.5% fewer tokens.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "xtikapi",
+    "douyin",
+    "xiaohongshu",
+    "tiktok",
+    "wechat",
+    "youtube",
+    "social-media-api",
+    "ai-agent"
+  ],
+  "homepage": "https://xtikapi.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xtikapi/xtikapi.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/xtikapi/xtikapi/issues"
+  },
+  "license": "MIT",
+  "author": "XTikAPI <support@xtikapi.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "xtikapi-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

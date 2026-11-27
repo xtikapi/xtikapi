@@ -1,0 +1,62 @@
+{
+  "name": "xtikapi",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK and CLI (npx xtikapi setup) for XTikAPI — social media data API & MCP across 19 platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, Instagram, X, Reddit).",
+  "keywords": [
+    "xtikapi",
+    "social-media-api",
+    "douyin",
+    "xiaohongshu",
+    "tiktok",
+    "wechat",
+    "youtube",
+    "twitter",
+    "reddit",
+    "mcp",
+    "ai-agent",
+    "scraper-api"
+  ],
+  "homepage": "https://xtikapi.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xtikapi/xtikapi.git",
+    "directory": "packages/xtikapi"
+  },
+  "bugs": {
+    "url": "https://github.com/xtikapi/xtikapi/issues"
+  },
+  "license": "MIT",
+  "author": "XTikAPI <support@xtikapi.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "xtikapi": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

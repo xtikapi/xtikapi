@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xtikapi/mcp",
+  "title": "XTikAPI Social Media Data MCP",
+  "description": "Read public posts, videos, comments, profiles, and trends across 19 social platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, Instagram, X, Reddit). 229 endpoints, 94.5% token savings, pay per call.",
+  "websiteUrl": "https://xtikapi.com/mcp",
+  "repository": {
+    "url": "https://github.com/xtikapi/xtikapi",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xtikapi.com/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional if using OAuth 2.1. Otherwise pass 'Bearer dk_your_api_key' from https://xtikapi.com/settings/apikeys",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@xtikapi/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "XTIKAPI_API_KEY",
+          "description": "Your XTikAPI API key (starts with dk_). Get free trial credit at https://xtikapi.com/settings/apikeys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
