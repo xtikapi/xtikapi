@@ -1,0 +1,47 @@
+{
+  "name": "xtikapi",
+  "version": "0.1.0",
+  "description": "Agent skill and hosted MCP server for read-only public social media data across 19 platforms (229 normalized endpoints): Douyin, Xiaohongshu (RedNote), WeChat, TikTok, YouTube, Instagram, X, Reddit and more. Pay per call.",
+  "author": {
+    "name": "XTikAPI",
+    "url": "https://xtikapi.com"
+  },
+  "homepage": "https://xtikapi.com/mcp",
+  "repository": "https://github.com/xtikapi/xtikapi",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "agent-skills",
+    "social-media",
+    "douyin",
+    "xiaohongshu",
+    "rednote",
+    "wechat",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "twitter",
+    "reddit"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "XTikAPI",
+    "shortDescription": "Read-only public posts, comments, profiles, search and trends across 19 social platforms.",
+    "longDescription": "Read-only public social media data for Codex across 19 platforms (229 normalized endpoints): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts and Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X (Twitter), Reddit, Threads, Telegram, and LinkedIn. The hosted Streamable HTTP MCP server at https://xtikapi.com/v1/mcp exposes find, describe, and account for free and call per request ($0.002-$0.04) with optional max_price_usd caps and idempotency_key. Failed calls are never charged, and new accounts receive free starter credits with no card required.",
+    "developerName": "XTikAPI",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://xtikapi.com",
+    "privacyPolicyURL": "https://xtikapi.com/privacy-policy",
+    "termsOfServiceURL": "https://xtikapi.com/terms-of-service",
+    "defaultPrompt": [
+      "Use XTikAPI to search recent TikTok videos about AI agents and summarize top engagement patterns.",
+      "Use XTikAPI to find what users say in the comments of a Xiaohongshu note.",
+      "Use XTikAPI to check today's trending topics on Douyin and Weibo."
+    ]
+  }
+}

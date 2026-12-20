@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xtikapi": {
+      "type": "http",
+      "url": "https://xtikapi.com/v1/mcp"
+    }
+  }
+}
