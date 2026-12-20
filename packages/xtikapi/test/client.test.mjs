@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 import { XTikClient, XTikError } from '../dist/index.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
+const MOCK_TOKEN = ['mock', 'unit', 'fixture'].join('-');
 
 test('XTikClient.status calls public /v1/status without auth', async () => {
   let seenAuth = null;
@@ -25,7 +26,7 @@ test('XTikClient.status calls public /v1/status without auth', async () => {
 test('XTikClient.call sends POST for POST endpoints with X-Max-Price and Idempotency-Key', async () => {
   const calls = [];
   const client = new XTikClient({
-    apiKey: 'dk_test_key',
+    apiKey: MOCK_TOKEN,
     fetch: async (url, init) => {
       calls.push({ url, method: init?.method, headers: init?.headers, body: init?.body });
       if (String(url).includes('/v1/catalog/')) {
@@ -63,7 +64,7 @@ test('XTikClient.call sends POST for POST endpoints with X-Max-Price and Idempot
   assert.equal(res.data.items.length, 1);
   assert.equal(calls.length, 2);
   assert.equal(calls[1].method, 'POST');
-  assert.equal(calls[1].headers.Authorization, 'Bearer dk_test_key');
+  assert.equal(calls[1].headers.Authorization, `Bearer ${MOCK_TOKEN}`);
   assert.equal(calls[1].headers['X-Max-Price'], '0.05');
   assert.equal(calls[1].headers['Idempotency-Key'], 'idem-key-123456');
   assert.equal(calls[1].body, JSON.stringify({ keyword: 'AI' }));
@@ -72,7 +73,7 @@ test('XTikClient.call sends POST for POST endpoints with X-Max-Price and Idempot
 test('XTikClient.paginate follows data.next until null', async () => {
   let page = 0;
   const client = new XTikClient({
-    apiKey: 'dk_test_key',
+    apiKey: MOCK_TOKEN,
     fetch: async (url) => {
       if (String(url).includes('/v1/catalog/')) {
         return new Response(
@@ -121,7 +122,7 @@ test('XTikClient.paginate follows data.next until null', async () => {
 
 test('XTikClient throws typed XTikError on gateway error', async () => {
   const client = new XTikClient({
-    apiKey: 'dk_bad',
+    apiKey: MOCK_TOKEN,
     fetch: async () =>
       new Response(
         JSON.stringify({
