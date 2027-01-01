@@ -1,11 +1,11 @@
 ---
 name: xtikapi
-description: Query public social media data across 19 platforms (Douyin, Xiaohongshu, WeChat Official Accounts, WeChat Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X, Reddit, Threads, Telegram, LinkedIn) via XTikAPI REST or MCP. Use whenever the user asks to search videos/notes/posts, read comments, fetch profiles, inspect trending topics, or export WeChat articles.
+description: Query public social media data across 21 platforms (257 endpoints: Douyin, Xiaohongshu, WeChat Official Accounts, WeChat Channels, Kuaishou, Bilibili, Weibo, Zhihu, Toutiao, Xingtu, Pugongying, TikTok, YouTube, Instagram, X, Reddit, Threads, Telegram, LinkedIn, Lemon8) via XTikAPI REST or MCP. Use whenever the user asks to search videos/notes/posts, read comments, fetch profiles, inspect trending topics, or export WeChat articles.
 ---
 
 # XTikAPI Agent Skill
 
-Use XTikAPI to fetch structured, normalized public social media data across 19 platforms with a single API key (`Authorization: Bearer $XTIKAPI_API_KEY`) or the hosted MCP server (`https://xtikapi.com/v1/mcp`).
+Use XTikAPI to fetch structured, normalized public social media data across 21 platforms (257 endpoints) with a single API key (`Authorization: Bearer $XTIKAPI_API_KEY`) or the hosted MCP server (`https://xtikapi.com/v1/mcp`).
 
 ## Preferred Order
 
@@ -41,7 +41,7 @@ Merge every key in `data.next` into the next request's params until `data.next` 
 
 ## Common Flagship Endpoints
 
-- Douyin: `douyin.videos.search` (POST), `douyin.videos.detail`, `douyin.comments.list`, `douyin.accounts.detail`, `douyin.trends.list`
+- Douyin: `douyin.videos.search` (POST), `douyin.videos.detail`, `douyin.comments.list`, `douyin.accounts.detail`, `douyin.trends.hot`
 - Xiaohongshu: `xiaohongshu.notes.search`, `xiaohongshu.notes.detail`, `xiaohongshu.comments.list`, `xiaohongshu.accounts.detail`
 - WeChat MP: `wechat_mp.accounts.detail` (POST), `wechat_mp.posts.list` (POST), `wechat_mp.posts.detail` (POST), `wechat_mp.posts.metrics` (POST)
 - TikTok: `tiktok.videos.search`, `tiktok.videos.detail`, `tiktok.comments.list`, `tiktok.accounts.detail`
