@@ -2,13 +2,15 @@
 
 [![npm version](https://img.shields.io/npm/v/xtikapi)](https://www.npmjs.com/package/xtikapi)
 [![MCP npm](https://img.shields.io/npm/v/@xtikapi/mcp?label=%40xtikapi%2Fmcp)](https://www.npmjs.com/package/@xtikapi/mcp)
+[![xtikapi/xtikapi MCP server](https://glama.ai/mcp/servers/xtikapi/xtikapi/badges/score.svg)](https://glama.ai/mcp/servers/xtikapi/xtikapi)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-One API key and hosted MCP server for **19 social media platforms** (**229 normalized endpoints**): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts (公众号), WeChat Channels (视频号), Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X (Twitter), Reddit, Threads, Telegram, and LinkedIn.
+One API key and hosted MCP server for **21 social media platforms** (**257 normalized endpoints**): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts (公众号), WeChat Channels (视频号), Kuaishou, Bilibili, Weibo, Zhihu, Toutiao, Xingtu, Pugongying, TikTok, YouTube, Instagram, X (Twitter), Reddit, Threads, Telegram, LinkedIn, and Lemon8.
 
-- **Pay per call ($0.002 – $0.04)** — No monthly subscription, credits never expire, errors and timeouts are never charged.
-- **94.5% fewer tokens for AI agents** — Measured across 147 live platform recordings (2026-11-18): raw platform JSON averages 4.71M tokens (18.9 MB) vs 427k via REST (90.9% fewer) and 258k via MCP (94.5% fewer; Douyin 97.5%, TikTok 97.1%, WeChat MP 96.3%).
-- **Free trial credit** — Sign up at [xtikapi.com/settings/apikeys](https://xtikapi.com/settings/apikeys) (no credit card required).
+- **Pay per call ($0.002 – $0.10)** — No monthly subscription, credits never expire, errors and timeouts are never charged.
+- **94.4% fewer tokens for AI agents** — Measured across 180 live platform recordings (2026-12-02): raw platform JSON averages ~5.58M tokens (22.4 MB) vs ~481k via REST (91.4% fewer) and ~310k via MCP (94.4% fewer; Douyin 97.5%, TikTok 97.1%).
+- **Free trial credit ($0.20)** — Sign up at [xtikapi.com/settings/apikeys](https://xtikapi.com/settings/apikeys) (no credit card required).
+- **Quick links** — [MCP Docs](https://xtikapi.com/mcp) · [TikTok API](https://xtikapi.com/apis/tiktok) · [Xiaohongshu API](https://xtikapi.com/zh/apis/xiaohongshu) · [Free Twitter/X Profile Viewer](https://xtikapi.com/tools/twitter-profile-viewer) · [Free TikTok Profile Viewer](https://xtikapi.com/tools/tiktok-profile-viewer) · [Pricing](https://xtikapi.com/pricing)
 
 ---
 
@@ -60,9 +62,9 @@ For MCP clients that only support local stdio servers:
 
 | Tool | Cost | Description |
 | :--- | :--- | :--- |
-| `find` | Free | Search all 229 endpoints in English or Chinese (e.g. `"douyin video comments"`, `"小红书 笔记 搜索"`) |
+| `find` | Free | Search all 257 endpoints in English or Chinese (e.g. `"douyin video comments"`, `"小红书 笔记 搜索"`) |
 | `describe` | Free | Full parameter definitions, exact USD price, billing rule, paging rule, and example item |
-| `call` | $0.002–$0.04 | Execute an endpoint with optional `max_price_usd` and `idempotency_key` |
+| `call` | $0.002–$0.10 | Execute an endpoint with optional `max_price_usd` and `idempotency_key` |
 | `account` | Free | Check remaining balance and per-key spend limit |
 
 ---
